@@ -83,10 +83,11 @@ The schema is optimized for CRUD operations, case-based filtering, and timeline 
 ## 📸 **System Screenshots**
 
 ### 🔐 *Authentication Module*
-![Login Screenshot](screenshots/login.png)
+![Login Screenshot](screenshots/login.PNG)
+![Signup Screenshot](screenshots/sign.png)
 
 ### 📁 *Crime Records Module*
-![Crime Screenshot](screenshots/crime.png)
+![Crime Screenshot](screenshots/records.png)
 
 ### 👤 *Suspect & Victim Module*
 ![Suspect Screenshot](screenshots/suspects.png)

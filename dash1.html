@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Crime Sentinel Hub | Home</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+      color: #002244;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    nav h2 {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #004aad;
+    }
+
+    nav a {
+      text-decoration: none;
+      margin-left: 1rem;
+      padding: 0.5rem 1rem;
+      font-weight: 600;
+      border-radius: 6px;
+      color: #004aad;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #004aad;
+      color: #fff;
+    }
+
+    /* Hero Banner */
+    .hero {
+      text-align: center;
+      padding: 3rem 2rem;
+      background: linear-gradient(120deg, #a1c4fd, #c2e9fb);
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      color: #003366;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #333;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Stats Section */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      padding: 2rem 6%;
+    }
+    .stat-card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .stat-card h2 {
+      color: #004aad;
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .stat-card p {
+      color: #444;
+      font-weight: 600;
+    }
+    .stat-card:hover {
+      transform: translateY(-6px);
+    }
+
+    /* Dashboard Modules */
+    .dashboard {
+      flex: 1;
+      padding: 2rem 6%;
+      text-align: center;
+    }
+
+    .dashboard h2 {
+      font-size: 1.8rem;
+      margin-bottom: 2rem;
+      color: #003366;
+    }
+
+    .module-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .module-card {
+      background: #fff;
+      padding: 2rem 1.5rem;
+      border-radius: 14px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .module-card img {
+      width: 60px;
+      margin-bottom: 1rem;
+    }
+
+    .module-card h3 {
+      font-size: 1.2rem;
+      color: #004aad;
+      margin-bottom: 0.5rem;
+    }
+
+    .module-card p {
+      font-size: 0.9rem;
+      color: #444;
+    }
+
+    .module-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 20px rgba(0,74,173,0.2);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.6);
+      font-weight: 600;
+      color: #004aad;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h2> E-Crime Sentinel Hub</h2>
+    <div>
+      <a href="dashboard.php">Home</a>
+      <a href="logg.php">Login</a>
+      <a href="logout.php">Logout</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to E-Crime Sentinel Hub</h1>
+    <p>
+      A smart and secure crime management platform for law enforcement.  
+      Manage crime records, FIRs, suspects, victims, and evidence with ease,  
+      and analyze crime data using modern visualization tools.
+    </p>
+  </section>
+  <!-- Modules -->
+  <div class="dashboard">
+    <h2>Modules</h2>
+    <div class="module-grid">
+      <div class="module-card">
+        <h3>Crime Records</h3>
+        <p>Manage and track all crime cases efficiently.</p>
+         <a href="crimereco1.php">Open</a>
+      </div>
+
+      <div class="module-card">
+        <h3>Suspect & Victim Records</h3>
+        <p>Maintain details of suspects and victims linked to cases.</p>
+        <a href="suspvi1.php"class="btn">Open</a>
+      </div>
+
+      <div class="module-card">
+        <h3>Evidence Records</h3>
+        <p>Store and update case evidence with chain of custody.</p>
+        <a href="evidence.php"class="btn">Open</a>
+      </div>
+
+      <div class="module-card">
+        <h3>FIR Form</h3>
+        <p>Register and manage FIR reports quickly and securely.</p>
+        <a href="firform.php"class="btn">Open</a>
+      </div>
+
+      <div class="module-card">
+        <h3>Visualization</h3>
+       <p>Analyze crime data with charts, maps, and reports.</p>
+         <a href="repregrap.html"class="btn">Open</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 E-Crime Sentinel Hub | Crime Management Dashboard
+  </footer>
+
+</body>
+</html>
